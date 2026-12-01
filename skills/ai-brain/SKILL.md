@@ -12,6 +12,12 @@ with distilled notes in `notes/`, build knowledge in `knowledge/`, and an ingest
 `knowledge/building-ai-products.md` first** — it is the decision-oriented distillation (prompt → RAG →
 fine-tuning, SFT/LoRA/QLoRA/MoE, data, evals, inference, deployment), drawn from the S/A-tier sources.
 
+Other reusable knowledge files (general, consumed by any project — the actual apps live in their own repos):
+- `knowledge/document-ocr-extraction.md` — strong OCR / document data extraction (managed vs open-source
+  vs VLM, when to use which, quality rules).
+- `knowledge/llm-fact-checking.md` — AI double-check / verification patterns (layered checks, grounding,
+  per-claim citations, evals, recall-first).
+
 Seeded from @marina.wyss "AI Resources Ranked" tier list (2026). Tiers S (best) → D (skip/noise).
 
 ## Using the brain
