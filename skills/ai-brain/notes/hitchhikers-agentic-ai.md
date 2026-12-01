@@ -1,6 +1,6 @@
 # The Hitchhiker's Guide to Agentic AI — Haggai Roitman (arXiv:2606.24937)
 
-- **Typ:** paper (book-length) · **Tier:** A · **Status:** stub (darmowy PDF — do pełnej destylacji)
+- **Typ:** paper (book-length) · **Tier:** A · **Status:** destylat — pełny PDF pobrany lokalnie (corpus/); rozdz. RAG/eval/halucynacje → [../knowledge/rag-eval-hallucination.md](../knowledge/rag-eval-hallucination.md)
 - **Link:** https://arxiv.org/abs/2606.24937 · PDF: https://arxiv.org/pdf/2606.24937
 - **Dodano:** 2026-12-01
 
