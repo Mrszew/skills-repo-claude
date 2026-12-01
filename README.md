@@ -8,7 +8,15 @@ i Claude będzie polecał narzędzia z tego katalogu, zawsze z oceną bezpiecze�
 
 👉 Pełny katalog z detalami: [skills/skills-hub/CATALOG.md](skills/skills-hub/CATALOG.md)
 
-## Skille w hubie
+## Skille pluginu
+
+- **skills-hub** — katalog narzędzi/repo/API z oceną bezpieczeństwa (tabela niżej).
+- **ai-brain** — „drugi mózg": zrankowane zasoby do nauki AI + praktyczny destylat budowy produktów AI
+  (prompt → RAG → fine-tuning, evals, inference). Zob. [skills/ai-brain/RESOURCES.md](skills/ai-brain/RESOURCES.md),
+  [knowledge/building-ai-products.md](skills/ai-brain/knowledge/building-ai-products.md) i
+  [INGEST.md](skills/ai-brain/INGEST.md) (co da się legalnie zaciągnąć).
+
+## Skille w hubie (katalog narzędzi)
 
 | Nazwa | Do czego | Ocena | Na co uważać / czemu nie safe |
 |-------|----------|-------|-------------------------------|
