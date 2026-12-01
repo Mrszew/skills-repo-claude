@@ -1,4 +1,6 @@
 transcripts/
+corpus/*
+!corpus/MANIFEST.md
 *.vtt
 *.srt
 *.pdf
